@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Java
+*.class
+*.log
+target/
+build/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# React
+node_modules/
+dist/
+coverage/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Credentials
+*.pem
+*.key
+*.p12
+
+# Local database files
+postgres-data/
+measures.txt
